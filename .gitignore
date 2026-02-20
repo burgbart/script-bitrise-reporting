@@ -1,0 +1,17 @@
+# Cursor IDE
+.specstory/
+.cursorindexingignore
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output
+output/
+
+# Environment / secrets
+.env
